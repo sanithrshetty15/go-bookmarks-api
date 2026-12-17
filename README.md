@@ -69,9 +69,3 @@ http://localhost:8080
 ## Learning Resource
 
 Codynn – Go Backend Development Tutorial
-
-## Author
-
-Sanith R Shetty
-
-GitHub: https://github.com/sanithrshetty15
